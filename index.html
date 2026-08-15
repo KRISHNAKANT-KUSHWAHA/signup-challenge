@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up form</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <form id="signup-form" class="signup-card" novalidate>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Example@email.com" aria-describedby="email-message">
+        <p id="email-message" class="error-message">Make sure email is more than 3 characters and has @ and a .</p>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Your Password" aria-describedby="password-message">
+        <p id="password-message" class="error-message">Make sure password is more than 8 characters.</p>
+
+        <p id="success-message" class="form-success" hidden>All good to go</p>
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
